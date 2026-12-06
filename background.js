@@ -1,37 +1,12 @@
 const MENU_ITEMS = [
   {
     id: "rotate-image-cw",
-    title: "Rotate Image 90° CW",
-    contexts: ["image"]
-  },
-  {
-    id: "rotate-image-ccw",
-    title: "Rotate Image 90° CCW",
-    contexts: ["image"]
-  },
-  {
-    id: "rotate-image-180",
-    title: "Rotate Image 180°",
-    contexts: ["image"]
-  },
-  {
-    id: "reset-image",
-    title: "Reset Image Rotation",
+    title: "Rotate Image (90°)",
     contexts: ["image"]
   },
   {
     id: "rotate-all-cw",
-    title: "Rotate All Images 90° CW",
-    contexts: ["page", "selection"]
-  },
-  {
-    id: "rotate-all-ccw",
-    title: "Rotate All Images 90° CCW",
-    contexts: ["page", "selection"]
-  },
-  {
-    id: "reset-all",
-    title: "Reset All Images",
+    title: "Rotate All Images (90°)",
     contexts: ["page", "selection"]
   }
 ];
@@ -73,23 +48,8 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
     case "rotate-image-cw":
       sendToTab(tab.id, { action: "rotate_single", delta: 90, srcUrl: info.srcUrl }, frameId);
       break;
-    case "rotate-image-ccw":
-      sendToTab(tab.id, { action: "rotate_single", delta: -90, srcUrl: info.srcUrl }, frameId);
-      break;
-    case "rotate-image-180":
-      sendToTab(tab.id, { action: "rotate_single", delta: 180, srcUrl: info.srcUrl }, frameId);
-      break;
-    case "reset-image":
-      sendToTab(tab.id, { action: "reset_single", srcUrl: info.srcUrl }, frameId);
-      break;
     case "rotate-all-cw":
       sendToTab(tab.id, { action: "rotate_all", delta: 90 });
-      break;
-    case "rotate-all-ccw":
-      sendToTab(tab.id, { action: "rotate_all", delta: -90 });
-      break;
-    case "reset-all":
-      sendToTab(tab.id, { action: "reset_all" });
       break;
   }
 });

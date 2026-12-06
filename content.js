@@ -163,16 +163,16 @@
     if (!hoveredImage || !hoveredImage.isConnected) return;
     if (isEditableTarget(e.target)) return;
 
-    const key = e.key.toLowerCase();
-    if (key === "r") {
+    // Use e.code so shortcuts work regardless of active keyboard layout (e.g. Farsi, Arabic)
+    if (e.code === "KeyR") {
       e.preventDefault();
       e.stopPropagation();
       rotateElement(hoveredImage, 90);
-    } else if (key === "l") {
+    } else if (e.code === "KeyL") {
       e.preventDefault();
       e.stopPropagation();
       rotateElement(hoveredImage, -90);
-    } else if (key === "x") {
+    } else if (e.code === "KeyX") {
       e.preventDefault();
       e.stopPropagation();
       resetElement(hoveredImage);

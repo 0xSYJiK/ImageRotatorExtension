@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Image Rotator",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Quickly rotate web images 90° CW/CCW, 180°, or reset them via context menu, keyboard shortcuts, or toolbar popup.",
   "permissions": ["contextMenus", "activeTab", "scripting", "storage"],
   "action": {

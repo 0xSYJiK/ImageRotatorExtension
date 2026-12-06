@@ -5,9 +5,9 @@ A lightweight Chrome/Chromium Manifest V3 extension to quickly rotate web images
 ## Features
 
 - **Context Menu Actions**:
-  - Right-click any image: **Rotate Image 90° CW**, **Rotate Image 90° CCW**, **Rotate Image 180°**, or **Reset Image Rotation**.
-  - Right-click anywhere on a page: **Rotate All Images 90° CW**, **Rotate All Images 90° CCW**, or **Reset All Images**.
-- **Keyboard Shortcuts** (while hovering over an image):
+  - Right-click any image: **Rotate Image (90°)** directly in the top-level menu.
+  - Right-click anywhere on a page: **Rotate All Images (90°)** directly in the top-level menu.
+- **Keyboard Shortcuts** (while hovering over an image, works on any keyboard layout including Farsi/Persian):
   - `Shift + R` — Rotate 90° clockwise
   - `Shift + L` — Rotate 90° counter-clockwise
   - `Shift + X` — Reset image rotation
