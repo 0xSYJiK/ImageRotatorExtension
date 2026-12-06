@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Rotator</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <img src="icon.png" alt="Image Rotator" class="logo" />
+      <div>
+        <h1>Image Rotator</h1>
+        <p id="stats" class="stats">Checking page...</p>
+      </div>
+    </header>
+
+    <section class="actions">
+      <button id="btn-cw" class="btn btn-primary" title="Rotate all images 90° clockwise">
+        Rotate All 90° CW
+      </button>
+      <button id="btn-ccw" class="btn btn-secondary" title="Rotate all images 90° counter-clockwise">
+        Rotate All 90° CCW
+      </button>
+      <button id="btn-reset" class="btn btn-ghost" title="Reset all rotated images">
+        Reset All Images
+      </button>
+    </section>
+
+    <section class="setting">
+      <label class="toggle-label">
+        <input type="checkbox" id="toggle-autofit" checked />
+        <span>Auto-fit scale on 90° / 270°</span>
+      </label>
+    </section>
+
+    <footer class="shortcuts">
+      <div class="shortcut-row"><span>Hover + <kbd>Shift</kbd>+<kbd>R</kbd></span><span>+90° CW</span></div>
+      <div class="shortcut-row"><span>Hover + <kbd>Shift</kbd>+<kbd>L</kbd></span><span>-90° CCW</span></div>
+      <div class="shortcut-row"><span>Hover + <kbd>Shift</kbd>+<kbd>X</kbd></span><span>Reset</span></div>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
